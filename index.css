@@ -8,17 +8,27 @@
 
 body {
   min-height: 100;   
+  margin: 0;
   font-family: "farsan";
   line-height: 1;
-  background: #D0DDCD;
+  background-color: #D0DDCD;
 }
-.main {
-  min-height: 100;   
-  font-family: "farsan";
-  line-height: 1;
-  background: linear-gradient(to bottom, #678B5F, #84A27E, #D0DDCD);
-  height: 100%;
+
+body::before {
+  position: absolute;
+  content:"";
+  top: 0;
   width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, #678B5F, #84A27E, #D0DDCD);
+  pointer-events: none;
+  z-index: 0;
+
+}
+
+main, header, section, div {
+  position: relative;
+  z-index: 1;
 }
 
 .spacer {
@@ -129,6 +139,12 @@ body {
   text-align: justify;
 }
 
+.box-apropos img {
+    width: 100%;
+    min-width: 120px;
+    height: auto;
+  }
+
 .box-apropos:nth-child(odd) {
   margin-left: auto;
 }
@@ -148,3 +164,4 @@ footer {
  background-color: transparent;
  text-align: center;
 }
+
