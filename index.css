@@ -5,13 +5,20 @@
 }
 
 
+
 body {
   min-height: 100;   
   font-family: "farsan";
   line-height: 1;
+  background: #D0DDCD;
+}
+.main {
+  min-height: 100;   
+  font-family: "farsan";
+  line-height: 1;
   background: linear-gradient(to bottom, #678B5F, #84A27E, #D0DDCD);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
+  height: 100%;
+  width: 100%;
 }
 
 .spacer {
