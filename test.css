@@ -1,0 +1,52 @@
+@font-face {
+    font-family:"Suncos";
+    src: url(SuncosD.ttf); 
+  }
+  
+  @font-face {
+    font-family:"Suncos2";
+    src: url("fonts/Suncos.ttf");  
+  }
+
+h1 {
+    width: 600px;
+    margin: 0 auto;
+    font-style: italic;
+    font-weight: 100;
+    font-variant-ligatures: normal;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+h2 {
+    width: 600px;
+    margin: 0 auto;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: bold;
+    font-weight: 100;
+    font-variant-ligatures: normal;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+h3 {
+    width: 600px;
+    margin: 0 auto;
+    font-family: "Suncos", sans-serif;
+    font-style: italic;
+    font-weight: 100;
+    font-variant-ligatures: normal;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+h4 {
+    width: 600px;
+    margin: 0 auto;
+    font-family: "Suncos2", sans-serif;
+    font-style: italic;
+    font-weight: 100;
+    font-variant-ligatures: normal;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }

@@ -1,0 +1,113 @@
+
+@font-face {
+  font-family:"Suncos";
+  src: url("fonts/Suncos.ttf");  
+}
+
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 0 2%;
+    background: #2F4829;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    height: 50px;
+  }
+  
+  h1 {
+    color: white;
+    font-family: "Suncos", display;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 180%;
+    left: 20px;
+  }
+  
+  .nav-menu {
+    display: flex; /* Aligne horizontalement */
+    list-style: none; /* Supprime les puces */
+    gap: 1.4rem; /* Espace entre les liens */
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-link {
+    text-decoration: none; /* Supprime le soulignement */
+    color: white; /* Couleur du texte (ajuste selon ton vert) */
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border: 1px solid white; /* Contour blanc */
+    border-radius: 25px; /* Coins arrondis (optionnel) */
+    background: transparent;
+    transition: all 0.3s ease;
+    font-family: "Farsan", cursive;
+    font-size: 1rem;
+  }
+  
+  .nav-link.active {
+    background: white;
+    color: #2F4829;
+  }
+  
+  .nav-link:hover {
+    background: white; /* Effet au survol */
+    color: #2F4829;
+  }
+
+  
+  
+  /* Version téléphone */
+  
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2em;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 600px) {
+    .menu-toggle {
+      display: block;
+      position: absolute;
+      right: 20px;
+      top: 0px;
+      z-index: 10;
+      color: #91B18A;
+    }
+  
+    .nav-link {
+      color: #2F4829 !important; /* !important est utile si tu as déjà une couleur définie ailleurs qui pourrait entrer en conflit */
+    }
+  
+    .nav-link.active {
+      background: white;
+      color: #91B18A !important;
+    }
+  
+    .nav-link:hover {
+      background: white; /* Effet au survol */
+      color: #91B18A !important;
+    }
+  
+    .nav-menu {
+      display: none;
+      position: absolute;
+      top: 60px;
+      right: 10px;
+      background: white;
+      flex-direction: column;
+      width: 5em;
+      border-radius: 8px;
+      padding: 12px 0;
+    }
+    .nav-menu.open {
+      display: flex;
+    }
+  }

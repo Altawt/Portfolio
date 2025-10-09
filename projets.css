@@ -1,0 +1,152 @@
+body {
+    background-color: #A1BF9A;
+  }
+  
+  main {
+    margin-top: 60px; /* Même valeur que la hauteur du header */
+    position: relative;
+  }
+  
+  .projets1 {
+    text-align: center;
+    z-index: 10;
+    font-size: 4rem;
+    font-family: "Caesar Dressing", display;
+    font-weight: normal;
+    font-style: normal;
+    color: #2F4829;
+    white-space: nowrap;
+  }
+  
+  .projets2 {
+    position: absolute;
+    z-index: 10;
+    font-size: 4rem;
+    font-family: "Caesar Dressing", display;
+    font-weight: normal;
+    font-style: normal;
+    color: #407534;
+    top: 60px;
+    left: 55%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-stroke: 2px #407534;
+  }
+  
+  .projets3 {
+    position: absolute;
+    z-index: 10;
+    font-size: 4rem;
+    font-family: "Caesar Dressing", display;
+    font-weight: normal;
+    font-style: normal;
+    color: #407534;
+    top: 120px;
+    left: 60%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-stroke: 2px #407534;
+  }
+  
+  .carousel-container {
+    width: 100%;
+    margin: 130px auto 0 auto;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .carousel {
+    flex: 1; /* prend toute la place disponible */
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+  }
+  
+  .carousel-track {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    transition: opacity 0.3s ease;
+  }
+  .carousel-img {
+    transition: all 0.5s;
+    opacity: 0.6;
+    width: 70%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+  
+  .carousel-img.center {
+    width: 96%;
+    opacity: 1;
+    z-index: 1;
+    border: 3px solid #2F4829;
+    margin: 0 20;
+  }
+  
+  .carousel-btn {
+    background: #2F4829;
+    color: white;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+    z-index: 2;
+    border-radius: 50%;
+    width: 2.5em;
+    height: 2.5em;
+    margin: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+  
+  .carousel-btn:hover {
+    background: #4B6C42; /* Vert plus clair au survol */
+  }
+  
+  /* PARTIE MOBILE */
+  
+  @media (max-width: 768px) {
+    .projets1 {
+      top: 100px;
+      font-size: 3rem;
+    }
+  
+    .projets2 {
+      top: 40px;
+      font-size: 3rem;
+    }
+    .projets3 {
+      top: 80px;
+      font-size: 3rem;
+    }
+  }
+  
+  @media (max-width: 600px) {
+  
+    .carousel-container {
+    width: 100%;
+    margin: 90px auto 0 auto;
+    }
+  
+    .carousel-img {
+      display: none; /* ache toutes les images */
+    }
+  
+    .carousel-img.center {
+      display: block; /* montre seulement l'image centrale */
+    }
+  
+    .carousel-btn {
+      min-width: 30px; /* Minimum pour accessibilité tactile */
+      min-height: 30px;
+    }
+  }
+  
