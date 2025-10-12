@@ -10,10 +10,10 @@ menuToggle.addEventListener('click', () => {
 
 // Liste des images
 const imgUrls = [
-  "https://i.imgur.com/wxVVOlw.jpeg",
-  "https://i.imgur.com/dOR6PVP.jpeg",
-  "https://i.imgur.com/7treL6I.jpeg",
-  "https://i.imgur.com/xkmHRan.jpeg",
+  "images/moodboard_projet_app.png",
+  "images/figma_brouillon.PNG",
+  "images/figma_brouillon2.PNG",
+  "images/figma_final.PNG"
 ];
 let current = 0; // index de l'image centrale
 
